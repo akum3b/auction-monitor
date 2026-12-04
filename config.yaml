@@ -1,0 +1,70 @@
+# Настройки монитора аукционов.
+# Комментарии на русском, названия источников — как на сайтах.
+
+settings:
+  state_file: state/seen.json     # здесь хранится, какие объявления уже присланы
+  max_messages_per_run: 60        # больше — придёт одной сводкой со ссылками
+  notify_after_failures: 3        # предупреждать, если источник не отвечает N проверок подряд
+  retention_days: 120             # сколько дней помнить объявления
+
+sources:
+
+  # 1) eLicytacje KAS (налоговая, elicytacje.mf.gov.pl) — авто + недвижимость
+  kas:
+    type: kas
+    name: eLicytacje KAS
+    enabled: true
+    categories: [auto, nieruchomosci]
+    page_size: 50
+    max_pages: 4
+
+  # 2) Коморники (licytacje.komornik.pl) — вся недвижимость + авто
+  komornik:
+    type: komornik
+    name: Licytacje komornicze
+    enabled: true
+    # какие подкатегории «ruchomości» считать авто:
+    # CARS = легковые, TRUCKS = грузовые/доставочные, MOTORCYCLES = мотоциклы/квадроциклы
+    vehicle_subcategories: [CARS, TRUCKS]
+    page_size: 50
+    max_pages: 6
+
+  # 3) Agencja Mienia Wojskowego (amw.com.pl) — тендеры техники/авто и недвижимости
+  amw:
+    type: amw
+    name: AMW
+    enabled: true
+    movable: true
+    real_estate: true
+
+  # 4) Страницы городов, полиции, урядов (BIP).
+  #    Добавить свою гмину: скопируйте блок «- name: ...» и укажите адрес страницы
+  #    со списком объявлений. keywords — слова в тексте ссылки (регулярное выражение).
+  pages:
+    type: page_watch
+    name: BIP
+    enabled: true
+    pages:
+      - name: ZDM Warszawa (odholowane auta)
+        url: https://zdm.waw.pl/aktualnosci/
+        category: auto
+        link_pattern: "zdm\\.waw\\.pl/aktualnosci/[a-z0-9-]{8,}"
+        keywords: "odholowan|pod młotek|sprzedaj|sprzedaż|licytac|przetarg"
+
+      - name: Policja — KWP Wrocław (zbędne pojazdy)
+        url: https://dolnoslaska.bip.policja.gov.pl/KWW/informacje-o/zbedne
+        category: auto
+        link_pattern: "/KWW/informacje-o/zbedne/\\d+,.*\\.html$"
+
+      - name: Dolnośląski Urząd Wojewódzki — ogłoszenia
+        url: https://www.gov.pl/web/dolnoslaski-uw/ogloszenia
+        category: inne
+        link_pattern: "gov\\.pl/web/dolnoslaski-uw/"
+        keywords: "przetarg|sprzedaż|sprzedaz|licytac"
+        exclude: "rzeczoznawc"
+
+      # Пример для любой гмины (раскомментируйте и впишите свой адрес):
+      # - name: Gmina XYZ — przetargi
+      #   url: https://bip.gmina-xyz.pl/przetargi
+      #   category: nieruchomosci
+      #   keywords: "przetarg|sprzedaż|zbycie"
