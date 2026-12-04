@@ -85,7 +85,7 @@ def test_tgss_fetch_uses_session_steps_and_paginates():
     def handler(m, u, kw):
         calls.append(kw.get("params"))
         p = kw.get("params")
-        if isinstance(p, list):                         # krok 1: wybór typów
+        if p is None or isinstance(p, list):            # strona główna / krok 1
             return FakeResp(text="ok", url=u)
         if p.get("pagina") == "2":
             return FakeResp(text=fixture("es_tgss_results.html").replace("Siguiente", "x"), url=u)
@@ -93,8 +93,9 @@ def test_tgss_fetch_uses_session_steps_and_paginates():
 
     src = tgss.TgssSource("es_tgss", "TGSS", {})
     out = src.fetch(FakeSession(handler), lambda i: False, {})
-    assert calls[0] == [("opcion", "10"), ("EMB_TIPOBIEN", "0101"), ("EMB_TIPOBIEN", "0102"), ("EMB_TIPOBIEN", "0211")]
-    assert len(calls) == 3 and len(out) == 4
+    assert calls[1] == [("opcion", "10"), ("EMB_TIPOBIEN", "0101"), ("EMB_TIPOBIEN", "0102"), ("EMB_TIPOBIEN", "0211")]
+    assert calls[0] is None                          # najpierw strona główna (cookie sesji)
+    assert len(calls) == 4 and len(out) == 4
 
 
 # ---------------- BOE sumario ----------------

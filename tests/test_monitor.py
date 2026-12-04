@@ -21,6 +21,7 @@ def fixture(name):
 class FakeResp:
     def __init__(self, text="", data=None, url="", status=200):
         self.text = text
+        self.content = text.encode("utf-8")
         self._data = data
         self.url = url
         self.status_code = status

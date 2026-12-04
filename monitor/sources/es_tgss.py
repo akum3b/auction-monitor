@@ -32,7 +32,7 @@ def categorize(caption_type: str) -> str:
     return CAT_OTHER
 
 
-def parse_results(html: str, source_key: str, source_name: str) -> tuple[list[Listing], bool]:
+def parse_results(html: str | bytes, source_key: str, source_name: str) -> tuple[list[Listing], bool]:
     """Zwraca (ogłoszenia, czy jest następna strona)."""
     soup = BeautifulSoup(html, "html.parser")
     out: list[Listing] = []
@@ -90,6 +90,9 @@ class TgssSource(Source):
         kinds = self.options.get("types", ["rustica", "urbana", "vehiculo"])
         max_pages = int(self.options.get("max_pages", 60))
         params = [("opcion", "10")] + [("EMB_TIPOBIEN", TYPE_CODES[k]) for k in kinds]
+        # Сначала главная страница — портал выдаёт cookie сессии (JSESSIONID),
+        # без неё поиск возвращает пустой результат.
+        session.get(BASE).raise_for_status()
         r = session.get(CTRL, params=params)
         r.raise_for_status()
         out: list[Listing] = []
@@ -99,7 +102,8 @@ class TgssSource(Source):
                 q["pagina"] = str(page)
             r = session.get(CTRL, params=q)
             r.raise_for_status()
-            items, has_next = parse_results(r.text, self.key, self.name)
+            # r.content: портал не указывает кодировку в заголовке — BeautifulSoup определит её сам
+            items, has_next = parse_results(r.content, self.key, self.name)
             out.extend(items)
             if not has_next or not items:
                 break

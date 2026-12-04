@@ -45,7 +45,7 @@ def list_params(tipo: str, estado: str, page_hits: int) -> list[tuple[str, str]]
     ]
 
 
-def parse_list_page(html: str) -> tuple[list[dict], str | None]:
+def parse_list_page(html: str | bytes) -> tuple[list[dict], str | None]:
     """Zwraca (lista wpisów, adres następnej strony)."""
     soup = BeautifulSoup(html, "html.parser")
     items = []
@@ -72,7 +72,7 @@ def parse_list_page(html: str) -> tuple[list[dict], str | None]:
     return items, nxt
 
 
-def parse_detail_tables(html: str) -> dict[str, str]:
+def parse_detail_tables(html: str | bytes) -> dict[str, str]:
     soup = BeautifulSoup(html, "html.parser")
     out: dict[str, str] = {}
     for tr in soup.select("table tr"):
@@ -145,7 +145,7 @@ class BoeSubastasSource(Source):
                 r.raise_for_status()
                 pages = 0
                 while True:
-                    items, nxt = parse_list_page(r.text)
+                    items, nxt = parse_list_page(r.content)
                     for it in items:
                         general: dict = {}
                         goods: dict = {}
@@ -153,9 +153,9 @@ class BoeSubastasSource(Source):
                             details_left -= 1
                             try:
                                 g = session.get(DETAIL_URL, params={"idSub": it["id"], "ver": "1"})
-                                general = parse_detail_tables(g.text)
+                                general = parse_detail_tables(g.content)
                                 b = session.get(DETAIL_URL, params={"idSub": it["id"], "ver": "3"})
-                                goods = parse_detail_tables(b.text)
+                                goods = parse_detail_tables(b.content)
                             except Exception:  # детали не обязательны
                                 pass
                         out.append(build_listing(it, category, general, goods, self.key, self.name))
