@@ -1,0 +1,9 @@
+{"status":{"code":"200","text":"ok"},"data":{"sumario":{"metadatos":{"publicacion":"BOE","fecha_publicacion":"20261203"},"diario":[{"numero":"291","sumario_diario":{},"seccion":[
+{"codigo":"3","nombre":"III. Otras disposiciones","departamento":[{"codigo":"1","nombre":"MINISTERIO DE ECONOMÍA","epigrafe":[{"nombre":"Deuda del Estado","item":{"identificador":"BOE-A-2026-25455","titulo":"Resolución ... resultados de las subastas de Bonos y Obligaciones del Estado","url_html":"https://www.boe.es/x"}}]}]},
+{"codigo":"5B","nombre":"V. Anuncios. - B. Otros anuncios oficiales","departamento":[
+ {"codigo":"6110","nombre":"MINISTERIO DE DEFENSA","item":{"identificador":"BOE-B-2026-39950","titulo":"Resolución de la Junta Delegada de Enajenaciones y Liquidadora de Material del Arsenal de Cádiz por la que se anuncia la enajenación mediante subasta de ramales de cadenas de buques.","url_pdf":{"texto":"https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-B-2026-39950.pdf"},"url_html":"https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39950"}},
+ {"codigo":"7723","nombre":"MINISTERIO DE HACIENDA","item":[
+   {"identificador":"BOE-B-2026-40001","titulo":"Resolución de la Delegación de Economía y Hacienda en Madrid por la que se convoca subasta pública de inmuebles propiedad de la Administración General del Estado.","url_html":"https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40001"},
+   {"identificador":"BOE-B-2026-40002","titulo":"Anuncio de notificación de liquidaciones.","url_html":"https://www.boe.es/y"}]},
+ {"codigo":"9000","nombre":"MINISTERIO DE SANIDAD","item":{"identificador":"BOE-B-2026-40003","titulo":"Resolución de la Delegación del Gobierno para el Plan Nacional sobre Drogas, por la que se anuncia la venta en Subasta Pública Electrónica 7/2026 de Vehículos.","url_html":"https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40003"}}
+]}]}]}}}

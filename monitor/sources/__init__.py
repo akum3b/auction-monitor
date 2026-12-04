@@ -2,6 +2,10 @@ from __future__ import annotations
 
 from .amw import AmwSource
 from .base import Source
+from .es_boe_subastas import BoeSubastasSource
+from .es_boe_sumario import BoeSumarioSource
+from .es_escrapalia import EscrapaliaSource
+from .es_tgss import TgssSource
 from .kas import KasSource
 from .komornik import KomornikSource
 from .page_watch import PageWatchSource
@@ -11,6 +15,11 @@ SOURCE_TYPES: dict[str, type[Source]] = {
     "komornik": KomornikSource,
     "amw": AmwSource,
     "page_watch": PageWatchSource,
+    # Испания
+    "es_boe_subastas": BoeSubastasSource,
+    "es_tgss": TgssSource,
+    "es_boe_sumario": BoeSumarioSource,
+    "es_escrapalia": EscrapaliaSource,
 }
 
 

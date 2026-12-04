@@ -22,9 +22,9 @@ def format_listing(l: Listing) -> str:
     if l.subcategory:
         lines.append(f"🏷 {esc(l.subcategory)}")
     if l.price is not None:
-        lines.append(f"💰 Стартовая цена: <b>{esc(fmt_money(l.price))}</b>")
+        lines.append(f"💰 Стартовая цена: <b>{esc(fmt_money(l.price, l.currency))}</b>")
     if l.estimate is not None:
-        lines.append(f"📊 Оценка: {esc(fmt_money(l.estimate))}")
+        lines.append(f"📊 Оценка: {esc(fmt_money(l.estimate, l.currency))}")
     if l.location:
         lines.append(f"📍 {esc(l.location)}")
     if l.auction_start and l.auction_end:
@@ -49,7 +49,7 @@ def format_digest(items: list[Listing], header: str) -> list[str]:
     current = esc(header)
     for l in items:
         icon = CATEGORY_ICONS.get(l.category, "📦")
-        price = f" — {fmt_money(l.price)}" if l.price is not None else ""
+        price = f" — {fmt_money(l.price, l.currency)}" if l.price is not None else ""
         line = f'\n{icon} <a href="{html.escape(l.url, quote=True)}">{esc(l.title[:120])}</a>{esc(price)}'
         if len(current) + len(line) > TELEGRAM_LIMIT - 50:
             messages.append(current)

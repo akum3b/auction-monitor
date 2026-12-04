@@ -1,0 +1,4 @@
+{"skip":0,"pageSize":50,"count":2,"language":"es","data":[
+{"id":"0f5e6542-cfd8-4890-bc38-dd60aec0e8b0","name":"Renault ZOE R110 - Matrícula 5976LDV","categoryName":"Turismos y motocicletas","categoryHash":"turismos-y-motocicletas","location":{"country":"España","city":"Coslada","province":"Madrid","street":"Avenida Constitucion 9","postalCode":"28820"},"lastBid":150,"bidCount":1,"endDate":"2026-12-10T11:00:00+00:00","startDate":"2026-11-23T08:55:00+00:00","hash":"otros-202611111543168572","nextBid":160,"batchReference":"UFD0_000_0057_A"},
+{"id":"a1","name":"Furgoneta Ford Transit","categoryName":"Furgonetas","categoryHash":"furgonetas","location":{"city":"Sevilla","province":"Sevilla"},"lastBid":0,"bidCount":0,"endDate":"2026-12-15T11:00:00+00:00","startDate":"2026-12-01T08:00:00+00:00","hash":"ford-transit-1","nextBid":1200}
+],"facets":[]}

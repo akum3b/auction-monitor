@@ -51,13 +51,23 @@ def fmt_date(value: str | None) -> str:
         return value
 
 
-def fmt_money(value: float | None) -> str:
+def fmt_money(value: float | None, currency: str = "zł") -> str:
     if value is None:
         return ""
     s = f"{value:,.2f}".replace(",", " ").replace(".", ",")
     if s.endswith(",00"):
         s = s[:-3]
-    return f"{s} zł"
+    return f"{s} {currency}"
+
+
+def parse_es_number(text: str) -> float | None:
+    """'21.730,82 €' -> 21730.82 (format hiszpański: kropka = tysiące)."""
+    if not text:
+        return None
+    m = re.search(r"\d[\d.]*(?:,\d+)?", text)
+    if not m:
+        return None
+    return float(m.group(0).replace(".", "").replace(",", "."))
 
 
 def parse_pl_number(text: str) -> float | None:

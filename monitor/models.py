@@ -26,6 +26,7 @@ class Listing:
     subcategory: str = ""
     price: float | None = None        # cena wywołania / wywoławcza (zł)
     estimate: float | None = None     # suma oszacowania / wartość szacunkowa (zł)
+    currency: str = "zł"
     location: str = ""
     published: str = ""               # tekst daty publikacji
     auction_start: str = ""           # tekst daty rozpoczęcia licytacji / przetargu

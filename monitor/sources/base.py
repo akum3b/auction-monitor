@@ -14,6 +14,8 @@ class Source:
 
     key: str = ""
     name: str = ""
+    # True — пустой результат при первом запуске нормален (например, сводка BOE без торгов)
+    allow_empty_seed: bool = False
 
     def __init__(self, key: str, name: str, options: dict | None = None):
         self.key = key

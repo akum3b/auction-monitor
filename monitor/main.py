@@ -68,7 +68,7 @@ def run(config: dict, state: State, tg: Telegram, session) -> int:
             if state.is_seen(src.key, l.id):
                 state.mark_seen(src.key, l.id, today)
 
-        if not st["seeded"] and not listings:
+        if not st["seeded"] and not listings and not getattr(src, "allow_empty_seed", False):
             # Пустой ответ при первом запуске подозрителен (сайт мог поменяться) —
             # не считаем источник подключённым, попробуем в следующий раз.
             log.warning("Источник %s: при первом запуске получено 0 объявлений", src.key)
