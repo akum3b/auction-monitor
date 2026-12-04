@@ -80,37 +80,56 @@ def test_kas_fetch_sends_correct_filters_and_stops_on_seen():
 
 # ---------------- Komornik ----------------
 
-def test_komornik_filters_categories_and_parses():
-    data = json.loads(fixture("komornik_page.json"))
-    sess = FakeSession(lambda m, u, kw: FakeResp(data=data))
-    src = komornik.KomornikSource("komornik", "Licytacje komornicze", {"page_size": 50})
-    meta = {}
+def test_komornik_parse_search_page():
+    out = komornik.parse_search_page(fixture("komornik_search.html"), CAT_AUTO, "komornik", "Licytacje komornicze")
+    assert [l.id for l in out] == ["96102", "96105"]
+    car, flat = out
+    assert car.title == "OPEL CORSA rok prod.2014 przebieg 92 tys. km"
+    assert car.subcategory == "Samochody osobowe"
+    assert car.price == 9000.0 and car.estimate == 12000.0
+    assert car.location == "parking przy skrzyżowaniu ulic Jana Dymka i Jęczmiennej, 44-194 Knurów (śląskie)"
+    assert car.auction_start == "07.01.2027 13:00"
+    assert car.published == "04.12.2026"
+    assert "Tryb: licytacja stacjonarna" in car.extra
+    assert car.url == "https://licytacje.komornik.pl/licytacje/96102"
+    assert flat.price == 60750.0 and flat.auction_start == "18.02.2027 11:00"
+    assert "Tryb: e-licytacja" in flat.extra
+
+
+def test_komornik_search_url_encodes_sort():
+    u = komornik.search_url({"mainCategory": "MOVABLE", "subCategory": "CARS"}, 50, 100)
+    assert "sort=dateCreated%25DESC" in u and "subCategory=CARS" in u and "offset=100" in u and "limit=50" in u
+
+
+def _cards(ids):
+    return "".join(f'<a class="auction" href="/licytacje/{i}/x"><span>Opublikowano:</span><span>d</span><h3>T{i}</h3></a>' for i in ids)
+
+
+def test_komornik_pagination_and_watermarks():
+    pages = {0: [200, 199], 2: [198, 197], 4: [196, 195]}
+    def handler(m, u, kw):
+        off = int(u.split("offset=")[1].split("&")[0])
+        return FakeResp(text=_cards(pages[off]), url=u)
+    sess = FakeSession(handler)
+    src = komornik.KomornikSource("komornik", "K", {"page_size": 2, "max_pages": 10, "vehicle_subcategories": []})
+    meta = {"max_id": {"REAL_ESTATE": 197}}
     out = src.fetch(sess, lambda i: False, meta)
-    ids = [l.id for l in out]
-    assert ids == ["96103", "96102", "96100"]          # tokarka odfiltrowana
-    land, car, flat = out
-    assert land.category == CAT_REAL_ESTATE and land.subcategory == "Grunty"
-    assert land.price == 116400.0 and land.estimate == 174600.0
-    assert land.location == "ul. Wczasowa, 62-050 Dymaczewo Nowe (wielkopolskie)"
-    assert land.auction_start == "13.01.2027 11:00"
-    assert land.deposit_due == "11.01.2027"
-    assert land.url == "https://licytacje.komornik.pl/licytacje/96103"
-    assert car.category == CAT_AUTO and car.auction_end == ""  # licytacja stacjonarna
-    assert meta["max_id"] == 96103
+    assert len(sess.calls) == 2                        # druga strona zawiera 197 -> stop
+    assert meta["max_id"]["REAL_ESTATE"] == 200
+    assert [l.id for l in out] == ["200", "199", "198", "197"]
 
 
-def test_komornik_pagination_stops_at_known_id():
-    pages = {
-        0: {"items": [{"id": i, "mainCategory": "REAL_ESTATE", "subCategory": "LAND", "title": "x"} for i in range(200, 198, -1)]},
-        2: {"items": [{"id": i, "mainCategory": "REAL_ESTATE", "subCategory": "LAND", "title": "x"} for i in range(198, 196, -1)]},
-        4: {"items": [{"id": i, "mainCategory": "REAL_ESTATE", "subCategory": "LAND", "title": "x"} for i in range(196, 194, -1)]},
-    }
-    sess = FakeSession(lambda m, u, kw: FakeResp(data=pages[kw["json"]["offset"]]))
-    src = komornik.KomornikSource("komornik", "K", {"page_size": 2, "max_pages": 10})
-    meta = {"max_id": 197}
-    src.fetch(sess, lambda i: False, meta)
-    assert len(sess.calls) == 2          # druga strona zawiera 197 -> stop
-    assert meta["max_id"] == 200
+def test_komornik_queries_include_vehicle_subcategories():
+    src = komornik.KomornikSource("komornik", "K", {"vehicle_subcategories": ["CARS", "TRUCKS"]})
+    keys = [q[0] for q in src.queries()]
+    assert keys == ["REAL_ESTATE", "CARS", "TRUCKS"]
+
+
+def test_komornik_blocked_page_raises():
+    sess = FakeSession(lambda m, u, kw: FakeResp(text="<title>Strona zablokowana</title>", url=u))
+    src = komornik.KomornikSource("komornik", "K", {})
+    with pytest.raises(RuntimeError):
+        src.fetch(sess, lambda i: False, {})
 
 
 # ---------------- AMW ----------------

@@ -23,11 +23,12 @@ sources:
     type: komornik
     name: Licytacje komornicze
     enabled: true
+    real_estate: true
     # какие подкатегории «ruchomości» считать авто:
     # CARS = легковые, TRUCKS = грузовые/доставочные, MOTORCYCLES = мотоциклы/квадроциклы
     vehicle_subcategories: [CARS, TRUCKS]
     page_size: 50
-    max_pages: 6
+    max_pages: 4
 
   # 3) Agencja Mienia Wojskowego (amw.com.pl) — тендеры техники/авто и недвижимости
   amw:
@@ -55,6 +56,7 @@ sources:
         url: https://dolnoslaska.bip.policja.gov.pl/KWW/informacje-o/zbedne
         category: auto
         link_pattern: "/KWW/informacje-o/zbedne/\\d+,.*\\.html$"
+        verify_ssl: false   # у этого BIP неполная цепочка сертификата
 
       - name: Dolnośląski Urząd Wojewódzki — ogłoszenia
         url: https://www.gov.pl/web/dolnoslaski-uw/ogloszenia

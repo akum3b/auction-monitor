@@ -8,7 +8,7 @@
 | Источник | Что | Как получает данные |
 |---|---|---|
 | eLicytacje KAS (elicytacje.mf.gov.pl) | категория «Pojazdy» + весь раздел «Nieruchomości» | API сайта |
-| Licytacje komornicze (licytacje.komornik.pl) | вся недвижимость + легковые и грузовые авто | API сайта |
+| Licytacje komornicze (licytacje.komornik.pl) | вся недвижимость + легковые и грузовые авто | страница поиска сайта |
 | AMW (amw.com.pl) | тендеры техники/авто (по отделениям) + тендеры недвижимости | страницы сайта |
 | ZDM Warszawa | продажа эвакуированных машин | страница новостей |
 | Policja KWP Wrocław (BIP) | списанные полицейские машины | страница BIP |

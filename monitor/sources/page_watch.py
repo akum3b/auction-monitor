@@ -62,7 +62,13 @@ class PageWatchSource(Source):
         seeded = set(meta.get("seeded_pages") or [])
         for page in self.options.get("pages", []):
             try:
-                r = session.get(page["url"])
+                # verify_ssl: false — tylko dla stron z błędnie skonfigurowanym
+                # certyfikatem (np. BIP policji). Czytamy publiczną stronę, nic nie wysyłamy.
+                verify = bool(page.get("verify_ssl", True))
+                if not verify:
+                    import urllib3
+                    urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+                r = session.get(page["url"], verify=verify)
                 r.raise_for_status()
             except Exception as e:  # jedna strona nie może zatrzymać pozostałych
                 errors.append(f"{page.get('name', page['url'])}: {e}")
