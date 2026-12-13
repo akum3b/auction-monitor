@@ -2,13 +2,17 @@ from __future__ import annotations
 
 from .amw import AmwSource
 from .base import Source
+from .email_alerts import EmailAlertsSource
+from .es_bop_alicante import BopAlicanteSource
 from .es_boe_subastas import BoeSubastasSource
+from .es_casa47 import Casa47Source
 from .es_boe_sumario import BoeSumarioSource
 from .es_escrapalia import EscrapaliaSource
 from .es_tgss import TgssSource
 from .kas import KasSource
 from .komornik import KomornikSource
 from .page_watch import PageWatchSource
+from .rss import RssSource
 
 SOURCE_TYPES: dict[str, type[Source]] = {
     "kas": KasSource,
@@ -20,6 +24,11 @@ SOURCE_TYPES: dict[str, type[Source]] = {
     "es_tgss": TgssSource,
     "es_boe_sumario": BoeSumarioSource,
     "es_escrapalia": EscrapaliaSource,
+    "es_bop_alicante": BopAlicanteSource,
+    "es_casa47": Casa47Source,
+    # универсальные
+    "rss": RssSource,
+    "email_alerts": EmailAlertsSource,
 }
 
 

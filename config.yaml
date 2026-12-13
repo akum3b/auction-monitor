@@ -110,3 +110,135 @@ sources:
     name: 🇪🇸 Escrapalia
     enabled: true
     categories: [auto, nieruchomosci]
+
+  # ================= ЭЛЬЧЕ (ELX) И ОКРЕСТНОСТИ — вся недвижимость =================
+  # Всё ниже уходит в отдельную группу Telegram (секрет TELEGRAM_CHAT_ID_ELCHE).
+  # Пока группа не подключена — в основной чат. Зона «elche» — список городов
+  # в разделе areas: в конце файла.
+
+  # 9) Portal de Subastas BOE — только провинция Alicante (03), только недвижимость,
+  #    затем фильтр по городу из карточки лота
+  elche_boe:
+    type: es_boe_subastas
+    name: 🌴 Эльче · Subastas BOE
+    chat: elche
+    area: elche
+    province: "03"
+    types: [I]
+    states: [PU, EJ]
+    page_hits: 500
+    max_pages: 2
+    max_details: 60
+
+  # 10) Seguridad Social — провинция Alicante, только недвижимость
+  elche_tgss:
+    type: es_tgss
+    name: 🌴 Эльче · Seguridad Social
+    chat: elche
+    area: elche
+    types: [rustica, urbana]
+    province: 3
+    autonoma: 9
+    max_pages: 10
+
+  # 11) BOE (сводка): торги/продажи недвижимости, где упомянута зона
+  elche_boe_sumario:
+    type: es_boe_sumario
+    name: 🌴 Эльче · BOE anuncios
+    chat: elche
+    area: elche
+    days_back: 3
+    sections: [5A, 5B, 5C]
+    include_other: false
+    only_categories: [nieruchomosci]
+
+  # 12) Escrapalia — недвижимость в зоне
+  elche_escrapalia:
+    type: es_escrapalia
+    name: 🌴 Эльче · Escrapalia
+    chat: elche
+    area: elche
+    categories: [nieruchomosci]
+
+  # 13) BOP Alicante (провинциальный бюллетень): продажи/аренда/торги муниципальной
+  #     недвижимости, участки, жильё — эдикты мэрий и SUMA
+  elche_bop:
+    type: es_bop_alicante
+    name: 🌴 Эльче · BOP Alicante
+    chat: elche
+    area: elche
+    days_back: 5
+
+  # 14) Новости мэрий и PIMESA (RSS) — только записи со словами про жильё/недвижимость
+  elche_news:
+    type: rss
+    name: 🌴 Эльче · новости
+    chat: elche
+    feeds:
+      - name: Ayuntamiento de Elche
+        url: https://www.elche.es/feed/
+      - name: PIMESA (муниципальная компания Эльче)
+        url: https://www.pimesa.es/feed/
+      - name: Ayuntamiento de Santa Pola
+        url: https://santapola.es/feed/
+      - name: Ayuntamiento de Crevillent
+        url: https://www.crevillent.es/feed/
+      - name: Ayuntamiento de Aspe
+        url: https://www.aspe.es/feed/
+      - name: Ayuntamiento de San Vicente del Raspeig
+        url: https://raspeig.es/feed/
+      - name: Ayuntamiento de Alicante
+        url: https://www.alicante.es/noticias-destacadas.xml
+
+  # 15) Casa 47 (государственная доступная аренда) — квартиры в зоне из открытых наборов
+  elche_casa47:
+    type: es_casa47
+    name: 🌴 Эльче · Casa 47
+    chat: elche
+    area: elche
+
+  # 16) Почтовые уведомления порталов (Idealista, Fotocasa, Habitaclia, pisos.com,
+  #     Milanuncios, банковские порталы, DOGV…) — из отдельного ящика по IMAP.
+  #     Включается само, когда заданы секреты IMAP_HOST, IMAP_USER, IMAP_PASSWORD.
+  elche_email:
+    type: email_alerts
+    name: 🌴 Эльче · почта
+    chat: elche
+    max_messages: 40
+
+# Зоны для фильтра «area:». Совпадение — по названию города (без учёта регистра/акцентов).
+areas:
+  elche:
+    name: Эльче и окрестности (~25 км)
+    towns:
+      - Elche
+      - Elx
+      - Torrellano
+      - El Altet
+      - Santa Pola
+      - Gran Alacant
+      - Crevillent
+      - Crevillente
+      - Aspe
+      - Alicante
+      - Alacant
+      - San Vicente del Raspeig
+      - Sant Vicent del Raspeig
+      - Raspeig
+      - Sant Joan d'Alacant
+      - San Juan de Alicante
+      - Mutxamel
+      - Muchamiel
+      - El Campello
+      - Novelda
+      - Monforte del Cid
+      - Agost
+      - Hondón de las Nieves
+      - El Fondó de les Neus
+      - La Romana
+      - Albatera
+      - Catral
+      - San Fulgencio
+      - Guardamar del Segura
+      - Guardamar
+    postal_codes: []

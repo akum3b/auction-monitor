@@ -8,7 +8,11 @@ on:
   workflow_dispatch:
     inputs:
       test_telegram:
-        description: "Только отправить тестовое сообщение в Telegram"
+        description: "Только отправить тестовое сообщение в Telegram (во все подключённые чаты)"
+        type: boolean
+        default: false
+      list_chats:
+        description: "Прислать в основной чат список групп, где есть бот (их chat_id)"
         type: boolean
         default: false
 
@@ -39,17 +43,31 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID_ELCHE: ${{ secrets.TELEGRAM_CHAT_ID_ELCHE }}
         run: python -m monitor.main --test-telegram
 
-      - name: Проверка источников
-        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test_telegram) }}
+      - name: Список чатов бота
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.list_chats }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m monitor.main --list-chats
+
+      - name: Проверка источников
+        if: ${{ !(github.event_name == 'workflow_dispatch' && (inputs.test_telegram || inputs.list_chats)) }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID_ELCHE: ${{ secrets.TELEGRAM_CHAT_ID_ELCHE }}
+          IMAP_HOST: ${{ secrets.IMAP_HOST }}
+          IMAP_PORT: ${{ secrets.IMAP_PORT }}
+          IMAP_USER: ${{ secrets.IMAP_USER }}
+          IMAP_PASSWORD: ${{ secrets.IMAP_PASSWORD }}
+          IMAP_FOLDER: ${{ secrets.IMAP_FOLDER }}
         run: python -m monitor.main
 
       - name: Сохранить состояние
-        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test_telegram) }}
+        if: ${{ !(github.event_name == 'workflow_dispatch' && (inputs.test_telegram || inputs.list_chats)) }}
         run: |
           git config user.name "auction-monitor-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -43,6 +43,7 @@ def parse_item(raw: dict, category: str, lot_base: str, source_key: str, source_
         price=float(next_bid) if next_bid else None,
         currency="€",
         location=location,
+        area_text=loc.get("city") or "",
         auction_start=fmt_dt(raw.get("startDate")),
         auction_end=fmt_dt(raw.get("endDate")),
         extra=extra,

@@ -231,10 +231,11 @@ class RecordingTelegram(Telegram):
         self.messages = []
         self.fail_after = fail_after
 
-    def send(self, text):
+    def send(self, text, chat=""):
         if self.fail_after is not None and len(self.messages) >= self.fail_after:
             raise TelegramError("boom")
         self.messages.append(text)
+        self.chat_log = getattr(self, "chat_log", []) + [chat]
         self.sent += 1
 
 

@@ -73,7 +73,8 @@ def test_tgss_parse_results():
     assert house.category == CAT_REAL_ESTATE and van.category == CAT_AUTO
     assert house.title == "Finca Urbana: CL SANTA APOLONIA (CARIÑO)"
     assert house.price == 21730.82 and house.estimate == 21730.82
-    assert house.location == "A CORUÑA" and house.published == "04/12/2026"
+    assert house.location == "CARIÑO, A CORUÑA" and house.published == "04/12/2026"
+    assert house.area_text == "CARIÑO"
     assert house.auction_start == "04/03/2027 09:30"
     assert "Номер: 1854LRF" in van.extra
     assert re.fullmatch(r"[0-9a-f]{16}", van.id)

@@ -34,3 +34,6 @@ class Listing:
     deposit_due: str = ""             # termin wpłaty wadium
     extra: list[str] = field(default_factory=list)  # dodatkowe linie
     silent: bool = False  # True = zapamiętaj bez powiadomienia (np. pierwsze pobranie nowej strony)
+    price_label: str = "Стартовая цена"  # podpis ceny w wiadomości (aukcje / sprzedaż / najem)
+    area_text: str = ""   # tekst do filtra obszaru (np. miejscowość); pusty = location + title
+    chat: str = ""        # klucz czatu Telegram ("" = główny), ustawiany z konfiguracji źródła

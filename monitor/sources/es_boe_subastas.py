@@ -35,14 +35,19 @@ ORIGIN_NAMES = {
 ID_RE = re.compile(r"SUB-[A-Z]{2}-\d{4}-[\w\-]+")
 
 
-def list_params(tipo: str, estado: str, page_hits: int) -> list[tuple[str, str]]:
-    return [
+def list_params(tipo: str, estado: str, page_hits: int, province: str = "") -> list[tuple[str, str]]:
+    params = [
         ("campo[2]", "SUBASTA.ESTADO.CODIGO"), ("dato[2]", estado),
         ("campo[3]", "BIEN.TIPO"), ("dato[3]", tipo),
+    ]
+    if province:  # kod INE prowincji, np. "03" = Alicante
+        params += [("campo[8]", "BIEN.COD_PROVINCIA"), ("dato[8]", province)]
+    params += [
         ("page_hits", str(page_hits)),
         ("sort_field[0]", "SUBASTA.FECHA_INICIO"), ("sort_order[0]", "desc"),
         ("accion", "Buscar"),
     ]
+    return params
 
 
 def parse_list_page(html: str | bytes) -> tuple[list[dict], str | None]:
@@ -123,6 +128,7 @@ def build_listing(item: dict, category: str, general: dict, goods: dict,
         estimate=estimate,
         currency="€",
         location=location,
+        area_text=goods.get("Localidad", ""),
         auction_start=_iso(general.get("Fecha de inicio", "")),
         auction_end=_iso(general.get("Fecha de conclusión", "")),
         extra=extra,
@@ -135,13 +141,14 @@ class BoeSubastasSource(Source):
         max_pages = int(self.options.get("max_pages", 6))
         max_details = int(self.options.get("max_details", 60))
         types = self.options.get("types", ["I", "V"])
+        province = str(self.options.get("province", "") or "")
         first_run = not meta.get("initialized")
         details_left = 0 if first_run else max_details
         out: list[Listing] = []
         for tipo in types:
             category = TYPES[tipo]
             for estado in self.options.get("states", ["PU", "EJ"]):
-                r = session.get(LIST_URL, params=list_params(tipo, estado, page_hits))
+                r = session.get(LIST_URL, params=list_params(tipo, estado, page_hits, province))
                 r.raise_for_status()
                 pages = 0
                 while True:

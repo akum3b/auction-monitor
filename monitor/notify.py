@@ -22,7 +22,7 @@ def format_listing(l: Listing) -> str:
     if l.subcategory:
         lines.append(f"🏷 {esc(l.subcategory)}")
     if l.price is not None:
-        lines.append(f"💰 Стартовая цена: <b>{esc(fmt_money(l.price, l.currency))}</b>")
+        lines.append(f"💰 {esc(l.price_label)}: <b>{esc(fmt_money(l.price, l.currency))}</b>")
     if l.estimate is not None:
         lines.append(f"📊 Оценка: {esc(fmt_money(l.estimate, l.currency))}")
     if l.location:
@@ -38,7 +38,8 @@ def format_listing(l: Listing) -> str:
     if l.published:
         lines.append(f"🕒 Опубликовано: {esc(l.published)}")
     lines.append(f"🏛 {esc(l.source_name)}")
-    lines.append(f'🔗 <a href="{html.escape(l.url, quote=True)}">Открыть объявление</a>')
+    if l.url:
+        lines.append(f'🔗 <a href="{html.escape(l.url, quote=True)}">Открыть объявление</a>')
     text = "\n".join(lines)
     return text[:TELEGRAM_LIMIT]
 
@@ -50,7 +51,10 @@ def format_digest(items: list[Listing], header: str) -> list[str]:
     for l in items:
         icon = CATEGORY_ICONS.get(l.category, "📦")
         price = f" — {fmt_money(l.price, l.currency)}" if l.price is not None else ""
-        line = f'\n{icon} <a href="{html.escape(l.url, quote=True)}">{esc(l.title[:120])}</a>{esc(price)}'
+        if l.url:
+            line = f'\n{icon} <a href="{html.escape(l.url, quote=True)}">{esc(l.title[:120])}</a>{esc(price)}'
+        else:
+            line = f"\n{icon} {esc(l.title[:120])}{esc(price)}"
         if len(current) + len(line) > TELEGRAM_LIMIT - 50:
             messages.append(current)
             current = esc(header + " (продолжение)")
@@ -64,25 +68,48 @@ class TelegramError(RuntimeError):
 
 
 class Telegram:
+    """Wysyłka do Telegrama. `chats` — dodatkowe czaty: {"elche": "-100123..."}.
+
+    Klucz "" (lub nieznany / nieustawiony) = główny czat `chat_id`.
+    """
+
     def __init__(self, token: str, chat_id: str, session: requests.Session | None = None,
-                 min_interval: float = 1.1, dry_run: bool = False):
+                 min_interval: float = 1.1, dry_run: bool = False, chats: dict[str, str] | None = None):
         self.token = token
         self.chat_id = chat_id
+        self.chats = {k: v for k, v in (chats or {}).items() if v}
         self.session = session or requests.Session()
         self.min_interval = min_interval
         self.dry_run = dry_run
         self._last = 0.0
         self.sent = 0
+        self.migrations: list[tuple[str, str]] = []   # (klucz czatu, nowy chat_id)
 
-    def send(self, text: str) -> None:
+    def resolve(self, chat: str = "") -> str:
+        return self.chats.get(chat) or self.chat_id
+
+    def get_updates(self) -> list[dict]:
+        """Ostatnie aktualizacje bota (bez potwierdzania — nie przekazujemy offset)."""
+        r = self.session.get(f"https://api.telegram.org/bot{self.token}/getUpdates",
+                             params={"timeout": 0, "allowed_updates": '["message","channel_post","my_chat_member","chat_member"]'},
+                             timeout=30)
+        try:
+            data = r.json()
+        except ValueError:
+            data = {}
+        if r.status_code != 200 or not data.get("ok"):
+            raise TelegramError(f"Telegram ответил {r.status_code}: {data.get('description', '')}")
+        return data.get("result") or []
+
+    def send(self, text: str, chat: str = "") -> None:
         if self.dry_run:
-            print("----- [dry-run] сообщение -----")
+            print(f"----- [dry-run] сообщение (чат '{chat or 'основной'}') -----")
             print(text)
             self.sent += 1
             return
         url = f"https://api.telegram.org/bot{self.token}/sendMessage"
         payload = {
-            "chat_id": self.chat_id,
+            "chat_id": self.resolve(chat),
             "text": text,
             "parse_mode": "HTML",
             "disable_web_page_preview": True,
@@ -110,6 +137,17 @@ class Telegram:
             if r.status_code == 429:
                 retry = int((data.get("parameters") or {}).get("retry_after", 5))
                 time.sleep(retry + 1)
+                continue
+            new_id = (data.get("parameters") or {}).get("migrate_to_chat_id")
+            if r.status_code == 400 and new_id:
+                # Группа превращена в супергруппу — у неё новый chat_id
+                new_id = str(new_id)
+                if chat and chat in self.chats:
+                    self.chats[chat] = new_id
+                else:
+                    self.chat_id = new_id
+                self.migrations.append((chat, new_id))
+                payload["chat_id"] = new_id
                 continue
             if r.status_code == 400 and "parse" in str(data.get("description", "")).lower():
                 # Ошибка разметки — отправим тем же текстом без HTML
