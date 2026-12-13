@@ -2,8 +2,9 @@ name: Monitor aukcji
 
 on:
   schedule:
-    # каждые 30 минут (время UTC; GitHub может запускать с задержкой)
-    - cron: "*/30 * * * *"
+    # каждые 15 минут на «нечётных» минутах: в :00 и :30 GitHub перегружен
+    # и пропускает плановые запуски (время UTC)
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       test_telegram:
