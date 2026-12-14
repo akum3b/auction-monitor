@@ -183,8 +183,8 @@
    "seen": {}
   },
   "elche_bop": {
-   "fail_count": 2,
-   "fail_notified": false,
+   "fail_count": 3,
+   "fail_notified": true,
    "meta": {},
    "seeded": true,
    "seen": {
@@ -578,9 +578,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -3694,7 +3691,7 @@
    "meta": {
     "max_id": {
      "CARS": 96811,
-     "REAL_ESTATE": 96908,
+     "REAL_ESTATE": 96910,
      "TRUCKS": 96847
     }
    },
@@ -4483,7 +4480,9 @@
     "96905": "2026-12-14",
     "96906": "2026-12-14",
     "96907": "2026-12-14",
-    "96908": "2026-12-14"
+    "96908": "2026-12-14",
+    "96909": "2026-12-14",
+    "96910": "2026-12-14"
    }
   },
   "pages": {
