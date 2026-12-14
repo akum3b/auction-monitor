@@ -183,7 +183,7 @@
    "seen": {}
   },
   "elche_bop": {
-   "fail_count": 5,
+   "fail_count": 6,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
@@ -578,9 +578,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -3695,7 +3692,7 @@
    "meta": {
     "max_id": {
      "CARS": 96811,
-     "REAL_ESTATE": 96919,
+     "REAL_ESTATE": 96920,
      "TRUCKS": 96847
     }
    },
@@ -4495,16 +4492,14 @@
     "96916": "2026-12-14",
     "96917": "2026-12-14",
     "96918": "2026-12-14",
-    "96919": "2026-12-14"
+    "96919": "2026-12-14",
+    "96920": "2026-12-14"
    }
   },
   "pages": {
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_page_errors": [
-     "Policja — KWP Wrocław (zbędne pojazdy): HTTPSConnectionPool(host='dolnoslaska.bip.policja.gov.pl', port=443): Max retries exceeded with url: /KWW/informacje-o/zbedne (Caused by ConnectTimeoutError(<HTTPSConnection(host='dolnoslaska.bip.policja.gov.pl', port=443) at 0x74c685d9dd60>, 'Connection to dolnoslaska.bip.policja.gov.pl timed out. (connect timeout=40)'))"
-    ],
     "seeded_pages": [
      "https://dolnoslaska.bip.policja.gov.pl/KWW/informacje-o/zbedne",
      "https://www.gov.pl/web/dolnoslaski-uw/ogloszenia",
