@@ -598,7 +598,7 @@
    }
   },
   "elche_tgss": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -2118,7 +2118,7 @@
    }
   },
   "es_tgss": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
