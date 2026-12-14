@@ -183,7 +183,7 @@
    "seen": {}
   },
   "elche_bop": {
-   "fail_count": 9,
+   "fail_count": 10,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
@@ -621,7 +621,7 @@
    }
   },
   "es_boe": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {
     "initialized": true
