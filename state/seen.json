@@ -186,8 +186,8 @@
    "seen": {}
   },
   "elche_bop": {
-   "fail_count": 19,
-   "fail_notified": true,
+   "fail_count": 0,
+   "fail_notified": false,
    "meta": {},
    "seeded": true,
    "seen": {
