@@ -1,7 +1,7 @@
 {
  "sources": {
   "amw": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -549,6 +549,7 @@
     "28c6b818-7b95-4523-8fb4-6b2377e2af38": "2026-12-15",
     "2a54cc9b-bb8b-4d8c-b5ae-e72952389e68": "2026-12-15",
     "44a37bdd-df46-4021-b54c-c4e53750f512": "2026-12-15",
+    "45dcbbd0-4aef-49c6-9d39-9a09a011d8e5": "2026-12-15",
     "477bb72b-9cc4-468c-819b-493a469b2608": "2026-12-15",
     "4789a020-3d94-4c2b-8159-42fb13c5a9a5": "2026-12-15",
     "4ab1df90-e8e9-4589-95d6-a4c34ec0dcde": "2026-12-15",
@@ -591,9 +592,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -2169,6 +2167,7 @@
     "379ce7a7-1a0c-47f7-a076-86374385b864": "2026-12-10",
     "3eb64319-42a8-4025-8483-8d5dd1812836": "2026-12-15",
     "44a37bdd-df46-4021-b54c-c4e53750f512": "2026-12-15",
+    "45dcbbd0-4aef-49c6-9d39-9a09a011d8e5": "2026-12-15",
     "477bb72b-9cc4-468c-819b-493a469b2608": "2026-12-15",
     "4789a020-3d94-4c2b-8159-42fb13c5a9a5": "2026-12-15",
     "48837fa5-cb8a-469d-89e8-6f461aaacb09": "2026-12-10",
