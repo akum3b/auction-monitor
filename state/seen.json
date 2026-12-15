@@ -196,8 +196,8 @@
    "seen": {}
   },
   "elche_bop": {
-   "fail_count": 2,
-   "fail_notified": false,
+   "fail_count": 3,
+   "fail_notified": true,
    "meta": {},
    "seeded": true,
    "seen": {
@@ -3860,7 +3860,7 @@
    "meta": {
     "max_id": {
      "CARS": 97048,
-     "REAL_ESTATE": 97087,
+     "REAL_ESTATE": 97088,
      "TRUCKS": 97082
     }
    },
@@ -4782,7 +4782,8 @@
     "97084": "2026-12-15",
     "97085": "2026-12-15",
     "97086": "2026-12-15",
-    "97087": "2026-12-15"
+    "97087": "2026-12-15",
+    "97088": "2026-12-15"
    }
   },
   "pages": {
