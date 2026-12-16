@@ -600,7 +600,7 @@
    "fail_notified": false,
    "meta": {
     "last_feed_errors": [
-     "Ayuntamiento de Elche: 403 Client Error: Forbidden for url: https://www.elche.es/feed/"
+     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
     ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
@@ -3651,6 +3651,7 @@
     "c512aa18-33fa-496e-aa8c-fe26c1951c67": "2026-12-16",
     "c57ab60c-42a9-4ef3-83c0-d7ab7b2e3840": "2026-12-14",
     "c5994b95-3c58-463c-9b59-0d5b557c2e74": "2026-12-04",
+    "c642f288-7901-40dd-afb7-1bbeecf6a72f": "2026-12-16",
     "c6d4676c-8b74-4a22-957b-eb945144188c": "2026-12-04",
     "c7186268-e369-4c6d-92bf-399ce561bef8": "2026-12-14",
     "c7298e1e-21e5-4dab-8a8a-36fff503c42e": "2026-12-10",
@@ -3881,6 +3882,7 @@
     "fc944dc9-81f6-430f-9152-f9e669996573": "2026-12-04",
     "fcb453ca-f206-4189-bbd4-98d471abc6ad": "2026-12-16",
     "fcbe85bf-0b2a-4091-837e-3a46e977e37a": "2026-12-16",
+    "fce577e4-eb57-40ac-ac4d-c71e4bb994c4": "2026-12-16",
     "fcfd5094-5dc1-435a-baad-f0d104aca47c": "2026-12-16",
     "fd2995f0-4c75-4754-be05-80ffc0e8d73b": "2026-12-08",
     "fd3dc4eb-27ee-40b3-abe7-937ac9c1fd15": "2026-12-08",
@@ -3900,7 +3902,7 @@
    "meta": {
     "max_id": {
      "CARS": 97131,
-     "REAL_ESTATE": 97132,
+     "REAL_ESTATE": 97134,
      "TRUCKS": 97082
     }
    },
@@ -4867,7 +4869,9 @@
     "97129": "2026-12-16",
     "97130": "2026-12-16",
     "97131": "2026-12-16",
-    "97132": "2026-12-16"
+    "97132": "2026-12-16",
+    "97133": "2026-12-16",
+    "97134": "2026-12-16"
    }
   },
   "pages": {
