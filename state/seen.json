@@ -599,6 +599,10 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
+    "last_feed_errors": [
+     "Ayuntamiento de Elche: 403 Client Error: Forbidden for url: https://www.elche.es/feed/",
+     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
+    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -3081,6 +3085,7 @@
     "34a1f789-82b4-48a3-abe6-916eaeb2d9e7": "2026-12-08",
     "353d7796-728f-4a7b-94e2-35ef9a1969a5": "2026-12-16",
     "35ed78a2-80c2-4008-b64e-9ff6bd92d207": "2026-12-08",
+    "3624ae8f-bd4c-459c-9dc8-d5bd480277f2": "2026-12-16",
     "36d7a217-7891-4bc5-a23e-c5456b3fec9c": "2026-12-10",
     "36e38852-77e3-4a1e-b752-85cff2656fac": "2026-12-08",
     "37347e9e-acaa-40b5-8b1c-e935bfe956cf": "2026-12-16",
@@ -3170,6 +3175,7 @@
     "4ef1257c-845b-4943-89be-6656b765e6dd": "2026-12-16",
     "4ef2d320-0b56-48a3-a667-c816cb2f76d3": "2026-12-11",
     "4f277aed-9d74-4df0-9264-9def015f3e4c": "2026-12-16",
+    "4f4bf7c0-ac20-441a-abc1-8ba61f91a370": "2026-12-16",
     "4fbca446-2577-450b-aa4e-95e1b60dde67": "2026-12-04",
     "4fdd721b-224c-45df-8573-36f6e38789b3": "2026-12-15",
     "4fde0b46-2ca0-44be-a4dd-b6358ad45210": "2026-12-16",
@@ -3531,6 +3537,7 @@
     "a97ba165-d209-4262-b653-3874643c58f6": "2026-12-16",
     "a99fe8f2-75d4-4ee1-8c25-ca19ebf2f774": "2026-12-16",
     "a9a7ed9a-d628-439c-a49e-8b95e71c50d2": "2026-12-15",
+    "a9af3fea-37ad-4e6b-a6c2-49afba50d355": "2026-12-16",
     "aa0da596-dcb5-4d7b-a181-cc81d74cd702": "2026-12-16",
     "aa1698da-ccc7-4f9a-b85a-980bb267b2fa": "2026-12-16",
     "aa16d838-86e1-4e97-86a0-b10446e5e170": "2026-12-15",
@@ -3883,7 +3890,7 @@
    "meta": {
     "max_id": {
      "CARS": 97099,
-     "REAL_ESTATE": 97115,
+     "REAL_ESTATE": 97118,
      "TRUCKS": 97082
     }
    },
@@ -4833,13 +4840,19 @@
     "97112": "2026-12-16",
     "97113": "2026-12-16",
     "97114": "2026-12-16",
-    "97115": "2026-12-16"
+    "97115": "2026-12-16",
+    "97116": "2026-12-16",
+    "97117": "2026-12-16",
+    "97118": "2026-12-16"
    }
   },
   "pages": {
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
+    "last_page_errors": [
+     "Policja — KWP Wrocław (zbędne pojazdy): HTTPSConnectionPool(host='dolnoslaska.bip.policja.gov.pl', port=443): Max retries exceeded with url: /KWW/informacje-o/zbedne (Caused by ConnectTimeoutError(<HTTPSConnection(host='dolnoslaska.bip.policja.gov.pl', port=443) at 0x702460dc1370>, 'Connection to dolnoslaska.bip.policja.gov.pl timed out. (connect timeout=40)'))"
+    ],
     "seeded_pages": [
      "https://dolnoslaska.bip.policja.gov.pl/KWW/informacje-o/zbedne",
      "https://www.gov.pl/web/dolnoslaski-uw/ogloszenia",
