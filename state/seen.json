@@ -2855,7 +2855,7 @@
    }
   },
   "kas": {
-   "fail_count": 1,
+   "fail_count": 2,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
