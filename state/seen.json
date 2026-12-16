@@ -600,9 +600,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -3312,6 +3309,7 @@
     "6d8b8276-b317-4b21-8403-7559514f27ed": "2026-12-04",
     "6d8e0fe0-01b9-41c7-a5c7-0d78a8af9f01": "2026-12-16",
     "6d90de76-01cc-4133-8a91-5b4412875bce": "2026-12-04",
+    "6da0fc40-7a61-4e03-91d0-163627076997": "2026-12-16",
     "6dfa0e6a-f70c-4c35-916b-7f736f752ad2": "2026-12-08",
     "6e1169a2-3743-44d4-b7f7-f4d1cbe3505e": "2026-12-04",
     "6e81f18c-1d18-4bac-a960-52744742d816": "2026-12-14",
@@ -3757,6 +3755,7 @@
     "dc3d1dbb-9e61-40f5-9733-f58d8e95c21e": "2026-12-16",
     "dc8e6661-6e03-4a57-a7b5-aea9c4b38e9f": "2026-12-16",
     "dca68f00-e970-4607-bd03-fa8219870093": "2026-12-10",
+    "dd990d1a-d6cd-490a-94b7-0167cbb61463": "2026-12-16",
     "ddea8d09-2b8b-4d39-b460-c8b5044bdb92": "2026-12-16",
     "de0a696e-37d9-4525-97d7-c2d19218ba55": "2026-12-04",
     "de445189-00e7-42c4-a8c3-a784ecf60b65": "2026-12-16",
@@ -3923,7 +3922,7 @@
    "meta": {
     "max_id": {
      "CARS": 97131,
-     "REAL_ESTATE": 97145,
+     "REAL_ESTATE": 97148,
      "TRUCKS": 97082
     }
    },
@@ -4902,16 +4901,16 @@
     "97141": "2026-12-16",
     "97142": "2026-12-16",
     "97144": "2026-12-16",
-    "97145": "2026-12-16"
+    "97145": "2026-12-16",
+    "97146": "2026-12-16",
+    "97147": "2026-12-16",
+    "97148": "2026-12-16"
    }
   },
   "pages": {
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_page_errors": [
-     "Policja — KWP Wrocław (zbędne pojazdy): HTTPSConnectionPool(host='dolnoslaska.bip.policja.gov.pl', port=443): Max retries exceeded with url: /KWW/informacje-o/zbedne (Caused by ConnectTimeoutError(<HTTPSConnection(host='dolnoslaska.bip.policja.gov.pl', port=443) at 0x7fb3055ca5a0>, 'Connection to dolnoslaska.bip.policja.gov.pl timed out. (connect timeout=40)'))"
-    ],
     "seeded_pages": [
      "https://dolnoslaska.bip.policja.gov.pl/KWW/informacje-o/zbedne",
      "https://www.gov.pl/web/dolnoslaski-uw/ogloszenia",
