@@ -600,6 +600,9 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
+    "last_feed_errors": [
+     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
+    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -3111,6 +3114,7 @@
     "3ab132cd-b7e9-4940-9cb6-8ff74814b016": "2026-12-15",
     "3acab18c-a955-41ab-8345-90ca84bc809b": "2026-12-08",
     "3b272120-34e7-4cbd-9dce-f01ca58b2ebc": "2026-12-08",
+    "3b4a238c-4745-4e29-9fbe-2eb2dfa81677": "2026-12-16",
     "3b5bb1d5-8aee-4a6c-a01a-397e2f2913aa": "2026-12-04",
     "3b81e07c-2fc1-447d-a3cc-6eaf68498ca9": "2026-12-16",
     "3bf154f2-db3d-4ff2-b20d-aea93203c67f": "2026-12-14",
@@ -3303,6 +3307,7 @@
     "6c9ac776-e1f0-4291-a951-8484df679fbe": "2026-12-16",
     "6ccb81ba-48e7-48ee-a57e-1b8a935261f9": "2026-12-04",
     "6ceed4b5-79a8-4546-99ea-c490e94cb0a6": "2026-12-10",
+    "6d01b654-eef9-4f05-8caa-d103eae7c3ad": "2026-12-16",
     "6d1e0fbb-ee5e-4003-a1ba-343aacfa4f4b": "2026-12-10",
     "6d8b8276-b317-4b21-8403-7559514f27ed": "2026-12-04",
     "6d8e0fe0-01b9-41c7-a5c7-0d78a8af9f01": "2026-12-16",
@@ -3355,6 +3360,7 @@
     "774f23bb-9486-4920-acfa-81a301ba09c0": "2026-12-10",
     "776e4373-c3c4-458b-87de-357718bb946d": "2026-12-16",
     "7784ff8a-e64a-4051-a4ee-2505c5058ebf": "2026-12-04",
+    "77879306-07da-4696-b503-26c612b524b6": "2026-12-16",
     "77bcd4c1-fbf2-42a9-bab1-00c7c877f0e5": "2026-12-14",
     "77c2a1ff-f00b-47de-8fc8-1e06ffc41042": "2026-12-08",
     "782f074e-832f-45bd-ace0-b95217712f03": "2026-12-09",
@@ -3367,6 +3373,7 @@
     "79c1320e-64bb-4878-ab37-9cbebe012cfd": "2026-12-16",
     "79cd01b1-d98c-434b-a737-44d644c1d468": "2026-12-07",
     "7a30ea7f-80a3-4aa9-b354-b420915d6299": "2026-12-16",
+    "7a53d4db-4a25-493b-9841-39b64a3aa7f1": "2026-12-16",
     "7a69125b-8519-4d91-a60e-030b71f270b1": "2026-12-10",
     "7aa7a888-2be1-41d9-8dca-9533001e26f1": "2026-12-04",
     "7ab87234-5304-468a-bac6-1e715326410d": "2026-12-10",
@@ -3466,6 +3473,7 @@
     "9751368d-6b5e-4ded-a0ed-e2933888c458": "2026-12-08",
     "97bb9e39-39cb-40a4-988d-349424ef6829": "2026-12-10",
     "97d11ab3-8fe0-4377-92da-8bfa4272690e": "2026-12-08",
+    "97e00302-a3aa-47d3-91c0-cdf1e967751d": "2026-12-16",
     "980061a3-2f36-4f01-a961-470e0d6c81c5": "2026-12-10",
     "98262ebf-b918-4d0c-ae53-53cf288c664b": "2026-12-08",
     "98338223-51a1-4f92-9ebe-068b6cfef7ef": "2026-12-04",
@@ -3486,6 +3494,7 @@
     "9afbd8bf-2e98-4c33-86aa-3507cffdcb30": "2026-12-04",
     "9aff105c-add0-4ea4-a01f-abeaf90224ea": "2026-12-07",
     "9b918e25-037b-44f2-becb-a7d97b90215d": "2026-12-04",
+    "9bb8f104-de98-42a1-8fbe-8d8813e8c18b": "2026-12-16",
     "9bd38e4c-7647-4d21-b7be-f993c42bde7d": "2026-12-10",
     "9c2708d3-5ed8-4275-ab8c-fee04829ea8e": "2026-12-16",
     "9c530360-0cf4-4212-9229-28c73facf335": "2026-12-04",
@@ -3754,6 +3763,7 @@
     "deb7b224-0831-493f-bb9b-6b553b9a6911": "2026-12-16",
     "dedb3e88-09b6-474d-8fab-95ee1f5dc0be": "2026-12-04",
     "df2cdf0f-6071-4719-b0f4-4ed7459609ce": "2026-12-16",
+    "df3ba8c1-a035-47e0-af8d-97d504a93f56": "2026-12-16",
     "df8b83da-d722-493e-bb20-3cab79a4a751": "2026-12-04",
     "dfa9a115-be42-442f-b1ea-b93244efc31c": "2026-12-10",
     "dfb08311-04fb-45c6-9436-1edd1d6bdf02": "2026-12-08",
@@ -3913,7 +3923,7 @@
    "meta": {
     "max_id": {
      "CARS": 97131,
-     "REAL_ESTATE": 97142,
+     "REAL_ESTATE": 97145,
      "TRUCKS": 97082
     }
    },
@@ -4890,13 +4900,18 @@
     "97139": "2026-12-16",
     "97140": "2026-12-16",
     "97141": "2026-12-16",
-    "97142": "2026-12-16"
+    "97142": "2026-12-16",
+    "97144": "2026-12-16",
+    "97145": "2026-12-16"
    }
   },
   "pages": {
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
+    "last_page_errors": [
+     "Policja — KWP Wrocław (zbędne pojazdy): HTTPSConnectionPool(host='dolnoslaska.bip.policja.gov.pl', port=443): Max retries exceeded with url: /KWW/informacje-o/zbedne (Caused by ConnectTimeoutError(<HTTPSConnection(host='dolnoslaska.bip.policja.gov.pl', port=443) at 0x7fb3055ca5a0>, 'Connection to dolnoslaska.bip.policja.gov.pl timed out. (connect timeout=40)'))"
+    ],
     "seeded_pages": [
      "https://dolnoslaska.bip.policja.gov.pl/KWW/informacje-o/zbedne",
      "https://www.gov.pl/web/dolnoslaski-uw/ogloszenia",
