@@ -599,9 +599,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -2937,6 +2934,7 @@
     "121f7337-49fa-4d4a-acff-bb6e02a99055": "2026-12-08",
     "126f4c90-bf4b-4ce0-9be3-c44cd43214a1": "2026-12-16",
     "127517cc-8384-4b98-a249-4c957c850b7b": "2026-12-04",
+    "129bcff5-8890-4821-ba94-1a5e01e463a2": "2026-12-16",
     "13291506-e60a-4b5b-aea6-6d4025428342": "2026-12-16",
     "1368edd8-e523-4076-a46d-6753d7c52248": "2026-12-04",
     "14776841-4eea-4876-829e-b5f28e0f1e8a": "2026-12-16",
@@ -3148,6 +3146,7 @@
     "4a8204d3-45e2-4249-ab5e-e59508ec39a6": "2026-12-04",
     "4b8fbd59-b217-4b1b-9cb3-c2e8902759c1": "2026-12-11",
     "4bc81901-6907-4853-89b6-8b8737d7010f": "2026-12-04",
+    "4be850b2-850a-41da-aa4a-7c205942fa6c": "2026-12-16",
     "4c3e0803-4293-4e10-a7f8-15b5e5c94212": "2026-12-04",
     "4c494d4f-1ea6-42fb-9d2d-649885e68547": "2026-12-08",
     "4c53c063-4fa1-40fe-8fcb-7245cefd55bd": "2026-12-16",
@@ -3625,6 +3624,7 @@
     "c4f8eb13-db8a-40b2-8747-557c6d253a7c": "2026-12-15",
     "c5078a70-6a65-431c-93ab-5739c15f881c": "2026-12-15",
     "c50b2751-d5d5-436f-abae-2463a6ae8ebd": "2026-12-08",
+    "c512aa18-33fa-496e-aa8c-fe26c1951c67": "2026-12-16",
     "c57ab60c-42a9-4ef3-83c0-d7ab7b2e3840": "2026-12-14",
     "c5994b95-3c58-463c-9b59-0d5b557c2e74": "2026-12-04",
     "c6d4676c-8b74-4a22-957b-eb945144188c": "2026-12-04",
@@ -3757,6 +3757,7 @@
     "e6613402-c4dc-413a-8fe2-0e46ca896c49": "2026-12-08",
     "e6b4a1d7-b9c6-40b3-9994-9e2d2b727f2a": "2026-12-08",
     "e6d3a129-80b8-4423-9758-179c31c1817a": "2026-12-11",
+    "e7266798-626a-4e9c-9948-dfe915dcdcb7": "2026-12-16",
     "e7733364-660c-477d-b826-90b212d3214e": "2026-12-10",
     "e77c0c1e-080d-4ddf-91d8-79da9bc12352": "2026-12-10",
     "e7a23ab3-6155-4be7-8b66-7988924ddbc3": "2026-12-16",
@@ -4803,9 +4804,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_page_errors": [
-     "Policja — KWP Wrocław (zbędne pojazdy): HTTPSConnectionPool(host='dolnoslaska.bip.policja.gov.pl', port=443): Max retries exceeded with url: /KWW/informacje-o/zbedne (Caused by ConnectTimeoutError(<HTTPSConnection(host='dolnoslaska.bip.policja.gov.pl', port=443) at 0x7034d8423320>, 'Connection to dolnoslaska.bip.policja.gov.pl timed out. (connect timeout=40)'))"
-    ],
     "seeded_pages": [
      "https://dolnoslaska.bip.policja.gov.pl/KWW/informacje-o/zbedne",
      "https://www.gov.pl/web/dolnoslaski-uw/ogloszenia",
