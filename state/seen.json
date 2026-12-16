@@ -600,8 +600,7 @@
    "fail_notified": false,
    "meta": {
     "last_feed_errors": [
-     "Ayuntamiento de Elche: 403 Client Error: Forbidden for url: https://www.elche.es/feed/",
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
+     "Ayuntamiento de Elche: 403 Client Error: Forbidden for url: https://www.elche.es/feed/"
     ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
@@ -2955,6 +2954,7 @@
     "162476ed-0c3f-44ac-83c1-7cb7ad09d32e": "2026-12-10",
     "16281af7-0e5f-4030-a355-ab0086134959": "2026-12-16",
     "167e89e4-f520-4a91-aa0e-d1cf8ce4fbbb": "2026-12-09",
+    "16806ec6-e2f4-4831-abf7-faa331b98c95": "2026-12-16",
     "16f35726-fb9a-4320-bed2-913f341f53df": "2026-12-04",
     "16f74922-d841-4a0d-97cd-5583c0a7847d": "2026-12-16",
     "17a950a5-2274-444b-a900-8b5f99e87791": "2026-12-04",
@@ -3861,6 +3861,7 @@
     "fb5a6d56-269c-45b0-b44c-da471284f567": "2026-12-10",
     "fb5abca5-1ce8-4d45-bc56-471a12699e96": "2026-12-16",
     "fb644d8b-24ad-4734-beb0-7ae3f04b0400": "2026-12-04",
+    "fb801ffd-68e9-43a7-b297-54b7423fa581": "2026-12-16",
     "fb8f16f0-dd6e-40f1-898d-37c04f064277": "2026-12-04",
     "fba0dd81-68d7-4ac4-a1c4-fdf1c4c6c581": "2026-12-04",
     "fbbd69c0-8273-4eca-a297-0649cf66b121": "2026-12-08",
@@ -3889,8 +3890,8 @@
    "fail_notified": false,
    "meta": {
     "max_id": {
-     "CARS": 97099,
-     "REAL_ESTATE": 97118,
+     "CARS": 97120,
+     "REAL_ESTATE": 97119,
      "TRUCKS": 97082
     }
    },
@@ -4843,16 +4844,15 @@
     "97115": "2026-12-16",
     "97116": "2026-12-16",
     "97117": "2026-12-16",
-    "97118": "2026-12-16"
+    "97118": "2026-12-16",
+    "97119": "2026-12-16",
+    "97120": "2026-12-16"
    }
   },
   "pages": {
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_page_errors": [
-     "Policja — KWP Wrocław (zbędne pojazdy): HTTPSConnectionPool(host='dolnoslaska.bip.policja.gov.pl', port=443): Max retries exceeded with url: /KWW/informacje-o/zbedne (Caused by ConnectTimeoutError(<HTTPSConnection(host='dolnoslaska.bip.policja.gov.pl', port=443) at 0x702460dc1370>, 'Connection to dolnoslaska.bip.policja.gov.pl timed out. (connect timeout=40)'))"
-    ],
     "seeded_pages": [
      "https://dolnoslaska.bip.policja.gov.pl/KWW/informacje-o/zbedne",
      "https://www.gov.pl/web/dolnoslaski-uw/ogloszenia",
