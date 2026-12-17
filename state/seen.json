@@ -209,7 +209,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -609,7 +609,7 @@
    "fail_notified": false,
    "meta": {
     "last_feed_errors": [
-     "PIMESA (муниципальная компания Эльче): HTTPSConnectionPool(host='www.pimesa.es', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pimesa.es', port=443) at 0x74c2babec8c0>, 'Connection to www.pimesa.es timed out. (connect timeout=40)'))"
+     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
     ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
@@ -3002,6 +3002,7 @@
     "1a48455b-9a84-40f1-b98f-782684a47f4a": "2026-12-15",
     "1a99fa86-b101-4c67-aa3d-09e8af4f5f13": "2026-12-11",
     "1b6dcead-b070-484e-b274-7f60ad80bb81": "2026-12-14",
+    "1ba4a3cf-11ba-47f6-a7e3-7d44867771ba": "2026-12-17",
     "1c236b46-f794-42ec-ab85-03edc502b8f3": "2026-12-04",
     "1c715138-9d54-43cc-8245-ab3621cdb264": "2026-12-16",
     "1c837528-59a7-4dde-9328-90e3d0a397d2": "2026-12-15",
@@ -3060,12 +3061,14 @@
     "25c7a247-d8f3-4779-a622-68e9aa98336a": "2026-12-10",
     "264a2020-8d8a-4f0c-9d19-18cd790984f2": "2026-12-04",
     "2665a645-0ba7-4583-91c4-d775a0d6031e": "2026-12-04",
+    "268d9dc1-2e81-4cbb-897c-f22e3f2f5a04": "2026-12-17",
     "26ca1df1-bc31-4e47-b6f4-c39e3dce6bfa": "2026-12-08",
     "278d1f1c-1920-4140-af41-2b99d9e3c2fa": "2026-12-08",
     "27a8683a-a405-447d-9d11-88a22914f756": "2026-12-15",
     "27e42cb7-2f78-41aa-8213-b6ef1429748b": "2026-12-04",
     "2827ce42-4ba8-4b8d-85f4-c9ebbcee468d": "2026-12-17",
     "283403bb-b1cb-4de6-bed1-659e440e0247": "2026-12-16",
+    "284e07a7-0474-4d08-a9d5-35e62418b24d": "2026-12-17",
     "28ca7f34-6b04-44f2-87f0-d464464dca83": "2026-12-07",
     "28dd1799-606a-4482-bbaa-a7450676c0d0": "2026-12-14",
     "28f35a03-908b-4440-880a-4394275c8493": "2026-12-17",
@@ -4002,7 +4005,7 @@
    "meta": {
     "max_id": {
      "CARS": 97317,
-     "REAL_ESTATE": 97322,
+     "REAL_ESTATE": 97325,
      "TRUCKS": 97270
     }
    },
@@ -5076,7 +5079,10 @@
     "97319": "2026-12-17",
     "97320": "2026-12-17",
     "97321": "2026-12-17",
-    "97322": "2026-12-17"
+    "97322": "2026-12-17",
+    "97323": "2026-12-17",
+    "97324": "2026-12-17",
+    "97325": "2026-12-17"
    }
   },
   "pages": {
