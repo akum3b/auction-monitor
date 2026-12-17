@@ -609,9 +609,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "Ayuntamiento de San Vicente del Raspeig: HTTPSConnectionPool(host='raspeig.es', port=443): Max retries exceeded with url: /feed/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='raspeig.es', port=443): Read timed out. (read timeout=40)\"))"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -3686,6 +3683,7 @@
     "af6698ba-d97a-4b70-b2b2-0eff40e09377": "2026-12-10",
     "afd933da-eb0c-4b47-8dcc-196ad44e580e": "2026-12-08",
     "b0335661-da2b-448c-9681-49068c603497": "2026-12-16",
+    "b05bbf44-2504-4295-aab3-3b2a843e751d": "2026-12-17",
     "b0aabf29-7048-4d03-b531-56fe22e90d9b": "2026-12-17",
     "b0fe645f-b4fe-4139-ad0c-22ac01bed43f": "2026-12-17",
     "b17044e1-bc19-4ca1-84ec-edf42beba068": "2026-12-10",
@@ -4056,7 +4054,7 @@
    "meta": {
     "max_id": {
      "CARS": 97411,
-     "REAL_ESTATE": 97412,
+     "REAL_ESTATE": 97415,
      "TRUCKS": 97347
     }
    },
@@ -5217,7 +5215,10 @@
     "97409": "2026-12-17",
     "97410": "2026-12-17",
     "97411": "2026-12-17",
-    "97412": "2026-12-17"
+    "97412": "2026-12-17",
+    "97413": "2026-12-17",
+    "97414": "2026-12-17",
+    "97415": "2026-12-17"
    }
   },
   "pages": {
