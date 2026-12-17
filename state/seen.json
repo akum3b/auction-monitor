@@ -4060,7 +4060,7 @@
    }
   },
   "komornik": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {
     "max_id": {
