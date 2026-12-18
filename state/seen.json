@@ -605,6 +605,7 @@
     "e9efced5-a18c-42a1-afed-adc2d1490356": "2026-12-16",
     "ee1f6127-a0ac-4b41-8673-fe31740fa8ab": "2026-12-16",
     "f040615c-cc0f-415f-addc-3b6fc00f6d32": "2026-12-16",
+    "fa433546-2c4e-4518-88ba-3e4f7ff21212": "2026-12-18",
     "fbe9483a-091a-4c43-9ae4-eee218016f23": "2026-12-16"
    }
   },
@@ -612,10 +613,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "PIMESA (муниципальная компания Эльче): HTTPSConnectionPool(host='www.pimesa.es', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.pimesa.es', port=443): Failed to resolve 'www.pimesa.es' ([Errno -3] Temporary failure in name resolution)\"))",
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -648,7 +645,7 @@
    }
   },
   "elche_tgss": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -2336,12 +2333,13 @@
     "f040615c-cc0f-415f-addc-3b6fc00f6d32": "2026-12-16",
     "f43a21c3-d5da-4210-9d20-2fc66c74b7f3": "2026-12-18",
     "f745fead-53d5-4446-a384-f2f044e1fcc0": "2026-12-10",
+    "fa433546-2c4e-4518-88ba-3e4f7ff21212": "2026-12-18",
     "fbe9483a-091a-4c43-9ae4-eee218016f23": "2026-12-16",
     "fce456e6-be6b-4a53-ab15-dc0f8febd83c": "2026-12-18"
    }
   },
   "es_tgss": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -3133,6 +3131,7 @@
     "3054fa34-14bd-4613-b9fe-52dd4e11f3de": "2026-12-04",
     "30625e1d-ad2e-4c00-83ca-7a5b65a6d2bc": "2026-12-04",
     "30c96d0f-261d-4b56-be99-71de32cd8a7b": "2026-12-09",
+    "314405b1-fbb4-4c0a-9694-19001d6b1948": "2026-12-18",
     "31606a57-b49c-4bd5-a245-64a3d84c193d": "2026-12-08",
     "31986c60-4fcf-421e-b7c3-0cd49f5d2e5f": "2026-12-10",
     "31b7b117-57ee-4b61-9a5d-12a3f81df76c": "2026-12-18",
@@ -3600,6 +3599,7 @@
     "99205f3e-7c95-4518-acd7-6f3ea50b2da7": "2026-12-09",
     "992e1e97-4364-4fa8-ab57-f1372b832274": "2026-12-10",
     "99512020-3ae9-423b-b71d-fa5aadb4cdb9": "2026-12-04",
+    "9971c39c-a4dd-401f-b354-d1c73ea13c06": "2026-12-18",
     "99b63dc6-4ecf-4ab1-997d-85723caabee0": "2026-12-04",
     "9a5a8f17-63c6-4203-b701-a731f5f16869": "2026-12-14",
     "9a5ebc90-f7c2-4a10-981b-29d874412d9c": "2026-12-04",
@@ -4075,6 +4075,7 @@
     "fdd1b932-53a1-4790-a4a6-f98857f697de": "2026-12-08",
     "fe9d60fe-dcde-4455-9cf0-1d7cff82c396": "2026-12-15",
     "fea8e349-492d-4e2e-bde7-f2b0de61f29a": "2026-12-10",
+    "ff178fac-3315-4845-a4c2-4da0802a170d": "2026-12-18",
     "ff796234-4a0c-4848-afba-b62a251db47b": "2026-12-04",
     "ff7c2694-d828-4828-b66e-d51cbc6930c9": "2026-12-16",
     "fff0d753-cd08-40a5-9057-8cf4c0078477": "2026-12-08"
@@ -4086,7 +4087,7 @@
    "meta": {
     "max_id": {
      "CARS": 97434,
-     "REAL_ESTATE": 97441,
+     "REAL_ESTATE": 97443,
      "TRUCKS": 97438
     }
    },
@@ -5272,7 +5273,9 @@
     "97438": "2026-12-18",
     "97439": "2026-12-18",
     "97440": "2026-12-18",
-    "97441": "2026-12-18"
+    "97441": "2026-12-18",
+    "97442": "2026-12-18",
+    "97443": "2026-12-18"
    }
   },
   "pages": {
