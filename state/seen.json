@@ -612,6 +612,10 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
+    "last_feed_errors": [
+     "PIMESA (муниципальная компания Эльче): HTTPSConnectionPool(host='www.pimesa.es', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.pimesa.es', port=443): Failed to resolve 'www.pimesa.es' ([Errno -3] Temporary failure in name resolution)\"))",
+     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
+    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -644,7 +648,7 @@
    }
   },
   "elche_tgss": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -2337,7 +2341,7 @@
    }
   },
   "es_tgss": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -3426,6 +3430,7 @@
     "715c5b1f-cf32-4d2c-99a7-757869080c95": "2026-12-10",
     "7160e411-2727-4915-84f6-97b6b7f52baf": "2026-12-08",
     "7184706b-057c-4b5e-9297-0036ddda5fa9": "2026-12-14",
+    "726d27c6-df06-4b03-89e8-c620a7a3e22e": "2026-12-18",
     "7297c65a-52ba-4f59-9c73-b8179bfe5115": "2026-12-18",
     "7329137d-f464-47af-b0e6-8bc684ffb2b0": "2026-12-15",
     "734e0708-e9f6-41c5-aa94-45ca1fc2e6cf": "2026-12-10",
@@ -4081,7 +4086,7 @@
    "meta": {
     "max_id": {
      "CARS": 97434,
-     "REAL_ESTATE": 97440,
+     "REAL_ESTATE": 97441,
      "TRUCKS": 97438
     }
    },
@@ -5266,7 +5271,8 @@
     "97437": "2026-12-18",
     "97438": "2026-12-18",
     "97439": "2026-12-18",
-    "97440": "2026-12-18"
+    "97440": "2026-12-18",
+    "97441": "2026-12-18"
    }
   },
   "pages": {
