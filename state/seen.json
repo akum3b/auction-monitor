@@ -624,9 +624,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "Ayuntamiento de San Vicente del Raspeig: HTTPSConnectionPool(host='raspeig.es', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='raspeig.es', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
