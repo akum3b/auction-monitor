@@ -1,7 +1,7 @@
 {
  "sources": {
   "amw": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -228,7 +228,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 168,
+   "fail_count": 169,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
@@ -628,6 +628,9 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
+    "last_feed_errors": [
+     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
+    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
