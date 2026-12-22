@@ -1,7 +1,7 @@
 {
  "sources": {
   "amw": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -235,7 +235,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 227,
+   "fail_count": 228,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
@@ -636,9 +636,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -4452,6 +4449,7 @@
     "e9c719dd-b8fe-4592-9abb-37599be666c5": "2026-12-22",
     "e9c96e27-ae06-4d92-8dbc-7c37c9c04281": "2026-12-22",
     "e9d87753-cb54-4eab-bf45-52693782dfa2": "2026-12-08",
+    "e9e30b2e-67c2-4570-8415-28f39fccb32d": "2026-12-22",
     "ea3c3b9f-d898-44cc-b099-240db7346436": "2026-12-04",
     "ea3d2ed9-8c0b-4abc-a31f-f4522bebf4ab": "2026-12-04",
     "ea7102e1-d661-41bd-b48e-349de94b693e": "2026-12-04",
@@ -4577,7 +4575,7 @@
    "meta": {
     "max_id": {
      "CARS": 97763,
-     "REAL_ESTATE": 97798,
+     "REAL_ESTATE": 97801,
      "TRUCKS": 97747
     }
    },
@@ -5989,7 +5987,10 @@
     "97795": "2026-12-22",
     "97796": "2026-12-22",
     "97797": "2026-12-22",
-    "97798": "2026-12-22"
+    "97798": "2026-12-22",
+    "97799": "2026-12-22",
+    "97800": "2026-12-22",
+    "97801": "2026-12-22"
    }
   },
   "pages": {
