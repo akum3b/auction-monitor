@@ -1,7 +1,7 @@
 {
  "sources": {
   "amw": {
-   "fail_count": 2,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -238,7 +238,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 266,
+   "fail_count": 267,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
@@ -640,7 +640,7 @@
    "fail_notified": false,
    "meta": {
     "last_feed_errors": [
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
+     "PIMESA (муниципальная компания Эльче): HTTPSConnectionPool(host='www.pimesa.es', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pimesa.es', port=443) at 0x7fe78e02c950>, 'Connection to www.pimesa.es timed out. (connect timeout=40)'))"
     ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
