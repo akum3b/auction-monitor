@@ -1,7 +1,7 @@
 {
  "sources": {
   "amw": {
-   "fail_count": 1,
+   "fail_count": 2,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -238,7 +238,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 265,
+   "fail_count": 266,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
