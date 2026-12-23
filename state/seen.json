@@ -240,7 +240,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 343,
+   "fail_count": 344,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
@@ -4733,7 +4733,7 @@
    "fail_notified": false,
    "meta": {
     "max_id": {
-     "CARS": 98118,
+     "CARS": 98188,
      "REAL_ESTATE": 98187,
      "TRUCKS": 98178
     }
@@ -6360,13 +6360,17 @@
     "98183": "2026-12-23",
     "98184": "2026-12-23",
     "98186": "2026-12-23",
-    "98187": "2026-12-23"
+    "98187": "2026-12-23",
+    "98188": "2026-12-23"
    }
   },
   "pages": {
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
+    "last_page_errors": [
+     "Dolnośląski Urząd Wojewódzki — ogłoszenia: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/dolnoslaski-uw/ogloszenia (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    ],
     "seeded_pages": [
      "https://dolnoslaska.bip.policja.gov.pl/KWW/informacje-o/zbedne",
      "https://www.gov.pl/web/dolnoslaski-uw/ogloszenia",
