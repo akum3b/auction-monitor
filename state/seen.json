@@ -242,7 +242,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 427,
+   "fail_count": 428,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
@@ -659,9 +659,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -2523,6 +2520,7 @@
     "1f7a92ec-9177-4335-af44-05e2a9e203f0": "2026-12-11",
     "1fb7cae2-dc69-4049-9389-e5074d6e148a": "2026-12-17",
     "20ad2c40-7310-4918-9a5e-1d97e7587d66": "2026-12-10",
+    "240ba926-ec65-41bd-b87a-d55a1c218fce": "2026-12-24",
     "2411f94d-a517-4106-97cb-ad60b8fc6c17": "2026-12-23",
     "2418588e-7e57-42c5-a26a-ac677ee989f3": "2026-12-24",
     "24f624e4-cbeb-4645-a5dd-0cd34a82aa95": "2026-12-10",
@@ -2610,6 +2608,7 @@
     "90b3a524-dc39-49f7-bb16-e0cea8fab3f1": "2026-12-16",
     "9226c5a2-649b-44db-9657-15a8a4700492": "2026-12-10",
     "92a0dec2-febb-44ec-8994-80456e2c88d4": "2026-12-23",
+    "936752a9-c7ab-4b69-9ddb-5889ecad019d": "2026-12-24",
     "94c2af1c-4521-488f-bb6a-e96cad982a7e": "2026-12-23",
     "961d6797-7d40-47a6-b9a6-62ae61d27357": "2026-12-10",
     "98bf707a-6230-4bf4-a1f3-82f5a7648a5e": "2026-12-10",
