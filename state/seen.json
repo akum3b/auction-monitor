@@ -242,7 +242,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 446,
+   "fail_count": 447,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
@@ -659,9 +659,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "PIMESA (муниципальная компания Эльче): HTTPSConnectionPool(host='www.pimesa.es', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pimesa.es', port=443) at 0x7efecd705bb0>, 'Connection to www.pimesa.es timed out. (connect timeout=40)'))"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
