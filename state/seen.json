@@ -242,7 +242,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 454,
+   "fail_count": 455,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
@@ -254,7 +254,7 @@
    }
   },
   "elche_casa47": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
