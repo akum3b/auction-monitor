@@ -250,7 +250,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 637,
+   "fail_count": 638,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
@@ -4890,7 +4890,7 @@
    }
   },
   "komornik": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {
     "max_id": {
@@ -6531,7 +6531,7 @@
    }
   },
   "pages": {
-   "fail_count": 1,
+   "fail_count": 2,
    "fail_notified": false,
    "meta": {
     "last_page_errors": [
