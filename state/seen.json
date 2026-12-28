@@ -251,7 +251,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 720,
+   "fail_count": 721,
    "fail_notified": true,
    "meta": {},
    "seeded": true,
@@ -6533,7 +6533,7 @@
    }
   },
   "pages": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {
     "last_page_errors": [
