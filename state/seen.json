@@ -133,7 +133,7 @@
    }
   },
   "elche_boe": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {
     "initialized": true
@@ -250,7 +250,7 @@
    }
   },
   "elche_boe_sumario": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -683,9 +683,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -738,7 +735,7 @@
    }
   },
   "es_boe": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {
     "initialized": true
@@ -2639,7 +2636,7 @@
    }
   },
   "es_boe_sumario": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -4189,6 +4186,7 @@
     "668b98ed-a969-4dc3-89f1-a25147c67105": "2026-12-07",
     "66f5fc7a-7d41-4824-adeb-842f9e5a894c": "2026-12-04",
     "67240c3a-2577-4d5f-9f03-a862126201d1": "2026-12-29",
+    "6737f106-626a-484e-a619-b425e1a74258": "2026-12-29",
     "6754b1e1-7f3c-4103-92c2-ccf00e088bf5": "2026-12-07",
     "677e112c-ae9f-4cd7-8682-1a59bfb0adfb": "2026-12-29",
     "6785ba14-71ed-4b55-b627-6dbb32fb6146": "2026-12-29",
@@ -4551,6 +4549,7 @@
     "a3a96fda-8a3d-4022-95d1-15348c6dba54": "2026-12-08",
     "a3f122e2-1f8a-4793-a03d-37e8b18e80f5": "2026-12-15",
     "a3fca2df-26e6-4e67-948f-b1fd5f0cf2f0": "2026-12-29",
+    "a45b47b8-4204-43db-b889-cead7626e9fe": "2026-12-29",
     "a4ad37e1-5047-4c16-99a0-4677ad9d7965": "2026-12-04",
     "a4da4ca8-2e83-4a0c-b8f5-e8807ae81c1e": "2026-12-29",
     "a4f41b57-1300-442d-bfd8-843a68f4bef1": "2026-12-14",
@@ -5105,7 +5104,7 @@
    "meta": {
     "max_id": {
      "CARS": 98440,
-     "REAL_ESTATE": 98472,
+     "REAL_ESTATE": 98478,
      "TRUCKS": 98436
     }
    },
@@ -6926,7 +6925,9 @@
     "98469": "2026-12-29",
     "98470": "2026-12-29",
     "98471": "2026-12-29",
-    "98472": "2026-12-29"
+    "98472": "2026-12-29",
+    "98477": "2026-12-29",
+    "98478": "2026-12-29"
    }
   },
   "pages": {
@@ -6942,6 +6943,7 @@
    "seeded": true,
    "seen": {
     "1d57087b6404b677": "2026-12-29",
+    "486d93241b432bb4": "2026-12-29",
     "7c17c3e2bca93b82": "2026-12-16",
     "89e26407e2bf0430": "2026-12-16",
     "9ac5227f19b11831": "2026-12-16",
