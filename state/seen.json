@@ -129,11 +129,12 @@
     "nier-8894@11.12.2026 11:30": "2026-12-11",
     "nier-9161@08.01.2027 09:00": "2026-12-29",
     "nier-9164@11.12.2026 10:00": "2026-12-11",
-    "ruch-2200": "2026-12-08"
+    "ruch-2200": "2026-12-08",
+    "ruch-2201": "2026-12-29"
    }
   },
   "elche_boe": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {
     "initialized": true
@@ -250,7 +251,7 @@
    }
   },
   "elche_boe_sumario": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -683,9 +684,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -738,7 +736,7 @@
    }
   },
   "es_boe": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {
     "initialized": true
@@ -2639,7 +2637,7 @@
    }
   },
   "es_boe_sumario": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -2773,6 +2771,7 @@
     "0a23db5d-2535-47c9-a69d-5ed2a717c38d": "2026-12-16",
     "0da4ce46-92c6-465f-b027-98220f063beb": "2026-12-29",
     "0dd70734-c8ee-4110-bc48-645887db0233": "2026-12-10",
+    "0e0a19d7-8c80-4354-aae0-bf246f6e8b7c": "2026-12-29",
     "0f4549b3-a1af-4406-9fd5-c4615d011f7e": "2026-12-10",
     "0f5e6542-cfd8-4890-bc38-dd60aec0e8b0": "2026-12-10",
     "11f36e11-97b2-42e5-b9c8-5e70a3d961df": "2026-12-23",
@@ -2786,6 +2785,7 @@
     "1f7a92ec-9177-4335-af44-05e2a9e203f0": "2026-12-11",
     "1fb7cae2-dc69-4049-9389-e5074d6e148a": "2026-12-17",
     "20ad2c40-7310-4918-9a5e-1d97e7587d66": "2026-12-10",
+    "2190cb1c-dcda-4810-9e39-3802b955b6c1": "2026-12-29",
     "240ba926-ec65-41bd-b87a-d55a1c218fce": "2026-12-29",
     "2411f94d-a517-4106-97cb-ad60b8fc6c17": "2026-12-23",
     "2418588e-7e57-42c5-a26a-ac677ee989f3": "2026-12-29",
@@ -2903,6 +2903,7 @@
     "b3ad679b-8a27-4dc5-89c7-b6307fb01a5b": "2026-12-10",
     "b49aac73-f1ed-466d-bae6-a2b5488ca1d5": "2026-12-29",
     "b6a641be-6eb5-485e-b2a1-b00138681885": "2026-12-29",
+    "b70f3efb-de65-41ca-b343-40b2da1be3d5": "2026-12-29",
     "b729b77a-07a1-463c-af69-2aba802fb8cc": "2026-12-17",
     "b941149d-dba0-4fd3-a49e-79e33495a10f": "2026-12-10",
     "b956fb49-edc8-4711-a2ff-d02597e029fd": "2026-12-17",
@@ -2937,6 +2938,7 @@
     "da2da511-272f-4f9b-80ac-31771867d20f": "2026-12-16",
     "db282713-bd4a-4dc1-9867-81fe877a6f88": "2026-12-09",
     "dcefa741-b04c-4e61-8c95-76b10885a2e0": "2026-12-16",
+    "dd0db71d-67f1-42fb-b390-aff95a282534": "2026-12-29",
     "dd40064c-78f7-45e2-81da-d91ab38df2a2": "2026-12-29",
     "dd9b367c-ef42-4f8d-9430-516c13053f87": "2026-12-17",
     "dfdd327c-ff00-4697-9b6c-48bde56f6f84": "2026-12-10",
