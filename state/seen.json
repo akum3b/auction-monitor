@@ -266,7 +266,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -685,7 +685,7 @@
    "fail_notified": false,
    "meta": {
     "last_feed_errors": [
-     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
+     "PIMESA (муниципальная компания Эльче): HTTPSConnectionPool(host='www.pimesa.es', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pimesa.es', port=443) at 0x7f51175d0c80>, 'Connection to www.pimesa.es timed out. (connect timeout=40)'))"
     ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
@@ -5120,7 +5120,7 @@
    "meta": {
     "max_id": {
      "CARS": 98486,
-     "REAL_ESTATE": 98518,
+     "REAL_ESTATE": 98520,
      "TRUCKS": 98436
     }
    },
@@ -6963,7 +6963,9 @@
     "98515": "2026-12-30",
     "98516": "2026-12-30",
     "98517": "2026-12-30",
-    "98518": "2026-12-30"
+    "98518": "2026-12-30",
+    "98519": "2026-12-30",
+    "98520": "2026-12-30"
    }
   },
   "pages": {
