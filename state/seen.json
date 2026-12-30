@@ -1,7 +1,7 @@
 {
  "sources": {
   "amw": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -134,7 +134,7 @@
    }
   },
   "elche_boe": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {
     "initialized": true
@@ -251,7 +251,7 @@
    }
   },
   "elche_boe_sumario": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -266,7 +266,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -687,6 +687,9 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
+    "last_feed_errors": [
+     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
+    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -739,7 +742,7 @@
    }
   },
   "es_boe": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {
     "initialized": true
@@ -2642,7 +2645,7 @@
    }
   },
   "es_boe_sumario": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -3946,6 +3949,7 @@
     "38d03f85-90eb-49cb-b07a-58bfea32bc69": "2026-12-04",
     "3a0a0a14-8d4f-4a2a-bdb1-90d5eeb56ee8": "2026-12-10",
     "3a0e19ae-4e33-49f0-91b8-a0928807be79": "2026-12-10",
+    "3a3d5afb-9998-47e7-8f7c-5fd20ca0fb75": "2026-12-30",
     "3a6ef662-1c83-4a3f-8406-11792af21f4f": "2026-12-30",
     "3a811362-f157-429e-ad70-b8f38488e2fd": "2026-12-10",
     "3a83f8e3-8620-4d22-8d41-7a400b852dd0": "2026-12-16",
@@ -4377,6 +4381,7 @@
     "7fb8c7c8-522b-4c92-8d50-644f7311e432": "2026-12-15",
     "801e1abe-9ee0-45b3-b759-c9bec57031f9": "2026-12-14",
     "806bb071-d421-412f-a8f4-82474d5ae5dd": "2026-12-30",
+    "80942a04-9281-42df-810c-1e7bcd3431f8": "2026-12-30",
     "80b08d82-c38d-495c-94d2-24a7a8f107a8": "2026-12-16",
     "80e49b3f-4305-4138-b10c-a2bf84c6214d": "2026-12-30",
     "80f241fb-1ca1-4cb1-b1d6-28f22f9b5347": "2026-12-23",
@@ -4483,6 +4488,7 @@
     "94402e9f-b73b-49bc-8cd7-2773f7e04e92": "2026-12-30",
     "9455829e-183e-42c0-bf9c-3c37eaceeb25": "2026-12-30",
     "94a52886-ef9c-492c-998f-cf149a9e9e41": "2026-12-23",
+    "951eeedc-27c6-4879-a5bc-befbfd1ba075": "2026-12-30",
     "95346262-0353-4c46-a65c-b64d5c40d916": "2026-12-23",
     "957a255f-3297-4c5d-8558-7ca23a369535": "2026-12-30",
     "957f317d-1a25-483b-a6af-d56ce80656f2": "2026-12-04",
@@ -5109,6 +5115,7 @@
     "f8e35e93-78ee-42cf-8aad-b027abcfbcb3": "2026-12-30",
     "f9140f18-4a55-4000-b42a-fcbb0cb739f1": "2026-12-17",
     "f93a0331-3242-4089-b52c-7a9fdec39774": "2026-12-12",
+    "f9b08dd3-9d1e-40b1-a40a-3b1e0298aa43": "2026-12-30",
     "f9b1a222-6b8f-4c51-8058-3d199bf7fb0a": "2026-12-30",
     "f9bd2491-bf7e-4cf2-bc19-bb1f34bb4128": "2026-12-07",
     "fa179a23-0738-47d7-8d98-defc753aaf69": "2026-12-17",
@@ -5155,7 +5162,7 @@
    "meta": {
     "max_id": {
      "CARS": 98538,
-     "REAL_ESTATE": 98557,
+     "REAL_ESTATE": 98560,
      "TRUCKS": 98436
     }
    },
@@ -7036,7 +7043,10 @@
     "98554": "2026-12-30",
     "98555": "2026-12-30",
     "98556": "2026-12-30",
-    "98557": "2026-12-30"
+    "98557": "2026-12-30",
+    "98558": "2026-12-30",
+    "98559": "2026-12-30",
+    "98560": "2026-12-30"
    }
   },
   "pages": {
