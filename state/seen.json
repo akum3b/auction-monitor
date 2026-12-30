@@ -266,7 +266,7 @@
    }
   },
   "elche_bop": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -684,9 +684,6 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
-    "last_feed_errors": [
-     "PIMESA (муниципальная компания Эльче): HTTPSConnectionPool(host='www.pimesa.es', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pimesa.es', port=443) at 0x7f51175d0c80>, 'Connection to www.pimesa.es timed out. (connect timeout=40)'))"
-    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -4396,6 +4393,7 @@
     "8708d618-4555-42a0-931a-e2b33905a029": "2026-12-15",
     "872a37c1-d956-4236-b799-15117bd5425c": "2026-12-18",
     "872d2cc4-ee9d-4bf2-8a0e-5a19024e5de3": "2026-12-30",
+    "8746eba6-7258-4ce7-a71f-9051539e852d": "2026-12-30",
     "875c3a1f-bdc9-426b-985c-26e8570509d0": "2026-12-04",
     "87972f49-f92c-4437-b5a0-b076c5edeaf5": "2026-12-29",
     "88cf315d-6c98-43d2-8240-16ec0ab5a64d": "2026-12-10",
@@ -5120,7 +5118,7 @@
    "meta": {
     "max_id": {
      "CARS": 98486,
-     "REAL_ESTATE": 98520,
+     "REAL_ESTATE": 98522,
      "TRUCKS": 98436
     }
    },
@@ -6965,7 +6963,9 @@
     "98517": "2026-12-30",
     "98518": "2026-12-30",
     "98519": "2026-12-30",
-    "98520": "2026-12-30"
+    "98520": "2026-12-30",
+    "98521": "2026-12-30",
+    "98522": "2026-12-30"
    }
   },
   "pages": {
