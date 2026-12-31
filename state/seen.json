@@ -134,7 +134,7 @@
    }
   },
   "elche_boe": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {
     "initialized": true
@@ -253,7 +253,7 @@
    }
   },
   "elche_boe_sumario": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -689,6 +689,9 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
+    "last_feed_errors": [
+     "Ayuntamiento de Santa Pola: mismatched tag: line 93, column 2"
+    ],
     "seeded_feeds": [
      "https://raspeig.es/feed/",
      "https://santapola.es/feed/",
@@ -741,7 +744,7 @@
    }
   },
   "es_boe": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {
     "initialized": true
@@ -2645,7 +2648,7 @@
    }
   },
   "es_boe_sumario": {
-   "fail_count": 0,
+   "fail_count": 1,
    "fail_notified": false,
    "meta": {},
    "seeded": true,
@@ -3790,6 +3793,7 @@
     "1b1a0b5e-e13e-42b7-9849-dd2a1833a959": "2026-12-31",
     "1b6dcead-b070-484e-b274-7f60ad80bb81": "2026-12-14",
     "1b743881-a3df-4be4-8231-30e452c0dda4": "2026-12-31",
+    "1b7442d2-a583-4768-9cbb-e9e079b4812b": "2026-12-31",
     "1b7fe248-34bc-45d6-a1fc-81c8b88a9acf": "2026-12-23",
     "1ba4a3cf-11ba-47f6-a7e3-7d44867771ba": "2026-12-18",
     "1c236b46-f794-42ec-ab85-03edc502b8f3": "2026-12-04",
@@ -4507,6 +4511,7 @@
     "8ea99d46-0d3c-411c-9825-b7c3207d7bcf": "2026-12-16",
     "8eaf233b-dfdb-400e-8698-0f30a22974c0": "2026-12-31",
     "8f0b104b-2418-4cfa-b282-530dea189e08": "2026-12-23",
+    "8f11dae2-4def-41a9-92a2-c3a74bf8550f": "2026-12-31",
     "8f409bb0-c3a7-47cf-8a75-4cf4a377fe0e": "2026-12-30",
     "8f4b9758-552e-48e3-b9c0-9bfa4e981f18": "2026-12-04",
     "9019a2cc-de98-4d6b-93fb-76e5ebbfed90": "2026-12-15",
@@ -5235,7 +5240,7 @@
    "meta": {
     "max_id": {
      "CARS": 98666,
-     "REAL_ESTATE": 98696,
+     "REAL_ESTATE": 98699,
      "TRUCKS": 98632
     }
    },
@@ -7235,7 +7240,10 @@
     "98693": "2026-12-31",
     "98694": "2026-12-31",
     "98695": "2026-12-31",
-    "98696": "2026-12-31"
+    "98696": "2026-12-31",
+    "98697": "2026-12-31",
+    "98698": "2026-12-31",
+    "98699": "2026-12-31"
    }
   },
   "pages": {
