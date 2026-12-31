@@ -7256,6 +7256,9 @@
    "fail_count": 0,
    "fail_notified": false,
    "meta": {
+    "last_page_errors": [
+     "Dolnośląski Urząd Wojewódzki — ogłoszenia: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/dolnoslaski-uw/ogloszenia (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    ],
     "seeded_pages": [
      "https://dolnoslaska.bip.policja.gov.pl/KWW/informacje-o/zbedne",
      "https://www.gov.pl/web/dolnoslaski-uw/ogloszenia",
